@@ -1,3 +1,5 @@
+> Imported copy of [xai-org/grok-build](https://github.com/xai-org/grok-build) by xai-org, kept for reference.
+
 <div align="center">
 
 <h1>
